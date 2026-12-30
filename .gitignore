@@ -1,0 +1,40 @@
+# Personal notes and local agent settings
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+*-notlar.md
+
+# Raw job board responses and logs
+data/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Database backups (migrations are the only SQL files we keep)
+*.dump
+*.sql
+*.sql.gz
+!backend/src/stillopen/migrations/*.sql
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
