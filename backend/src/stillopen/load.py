@@ -95,6 +95,7 @@ def _store_postings(
                  description_html, first_published)
             VALUES (%s, %s, %s, %s, %s, %s, %s, %s)
             ON CONFLICT (source, external_id) DO UPDATE SET
+                title = EXCLUDED.title,
                 location = EXCLUDED.location,
                 url = EXCLUDED.url,
                 description_html = EXCLUDED.description_html,
